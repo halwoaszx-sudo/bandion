@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반디온 BandiON</title>
+<meta name="description" content="작은 빛을 켜고 새로운 세상을 연결하다. 13~19세 학교 밖 청소년이 크루가 되어 행사를 기획하고 운영하며 일 경험을 쌓습니다.">
+<meta property="og:title" content="반디온 BandiON | 학교 밖 청소년들이 만들어가는">
+<meta property="og:description" content="작은 빛을 켜고 새로운 세상을 연결하다. 크루 지원과 기관 문의를 받습니다.">
+<meta property="og:image" content="https://bandion.netlify.app/img/share.jpg">
+<meta property="og:url" content="https://bandion.netlify.app/">
+<link rel="canonical" href="https://bandion.netlify.app/">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{color-scheme:light;--night:#0e1a3c;--night2:#1a2b5c;--line:#3b4f88;--gold:#ffc52e;--navy:#1f3576;--blue:#31509f;--vivid:#2257e7;--cyan:#4fc3ff;--coral:#ff7a59;--sky:#e3ecff;--mist:#f3f6fd;--ink:#121318;--sub:#4b4d55;--pale:#ececf0}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.7 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+.band{padding-block:clamp(72px,9vw,136px);padding-inline:max(4.5vw,20px)}
+.in{max-width:1320px;margin-inline:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote,fieldset{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+h2{font-size:clamp(34px,5.2vw,64px);line-height:1.18;font-weight:800;letter-spacing:-.04em;text-wrap:balance}
+h3{font-size:24px;line-height:1.35;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+.lead{margin-top:20px;max-width:34em;font-size:clamp(18px,1.6vw,21px);line-height:1.65}
+a{color:inherit}button{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:0 28px;border-radius:999px;border:2px solid transparent;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.gold{background:var(--gold);color:var(--ink)}.btn.gold:hover{background:#ffdb75}
+.btn.ghost{border-color:currentColor;background:none}.btn.ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.night{background:var(--night);color:#fff}.night :focus-visible{outline-color:var(--gold)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--night);color:#fff}
+header .in{display:flex;align-items:center;gap:30px;min-height:68px;padding-inline:max(4.5vw,20px);max-width:none}
+header img{height:46px;width:auto;display:block}
+nav{display:flex;gap:28px;margin-left:auto;font-size:16px;font-weight:600}
+nav a{text-decoration:none;padding:10px 0;border-bottom:3px solid transparent;transition:border-color .2s}nav a:hover,nav a.on{border-color:var(--gold)}
+header .btn{min-height:44px;padding:0 20px;font-size:16px}
+#bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:0 0}
+@media(max-width:920px){nav{display:none}header .btn{margin-left:auto}}
+</style>
+<header><div class="in">
+  <a href="#top" aria-label="반디온 처음으로"><img src="img/logo-w.webp" width="361" height="150" alt="반디온 BandiON"></a>
+  <nav aria-label="주요 메뉴"><a href="#field">현장</a><a href="#numbers">숫자</a><a href="#work">하는 일</a><a href="#path">걸어갈 길</a><a href="#partner">기관 안내</a><a href="#faq">질문</a></nav>
+  <a class="btn gold" href="#apply" data-type="crew">크루 지원</a>
+</div><i id="bar"></i></header>
+
+<main id="top">
+<style>
+.hero{position:relative;overflow:hidden;background:#0b1430;color:#fff;min-height:min(860px,calc(100svh - 68px));padding:clamp(44px,6.5vw,100px) max(4.5vw,20px) 0;touch-action:pan-y}
+.hero .txt{position:relative;z-index:2;max-width:760px;pointer-events:none}.hero .txt a,.hero .txt button{pointer-events:auto}
+.hero h1{font-size:clamp(42px,6.6vw,92px);line-height:1.1;font-weight:800;letter-spacing:-.045em}
+.hero .who{font-size:clamp(18px,1.8vw,23px);font-weight:700;color:var(--gold);margin-bottom:18px}
+.hero .txt p.d{margin-top:26px;font-size:clamp(18px,1.5vw,20px);max-width:27em;color:#f4f4f6}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.scene,.fly{position:absolute;inset:0;width:100%;height:100%}.fly{z-index:1;pointer-events:none}
+.lit{transition:opacity 1.2s}.off .lit{opacity:0}
+@media(max-width:920px){.hero{min-height:0;padding-bottom:min(90vw,430px)}.scene{top:auto;height:min(112vw,580px)}}
+</style>
+<section class="hero off" id="hero">
+  <svg class="scene" viewBox="0 0 1440 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1430"/><stop offset=".62" stop-color="#1d3268"/><stop offset="1" stop-color="#3a5a99"/></linearGradient>
+      <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#ffb52e"/><stop offset="1" stop-color="#fff2c2"/></linearGradient>
+      <radialGradient id="halo"><stop stop-color="#ffd768" stop-opacity=".75"/><stop offset=".45" stop-color="#ffc52e" stop-opacity=".22"/><stop offset="1" stop-color="#ffc52e" stop-opacity="0"/></radialGradient>
+      <linearGradient id="road" x1=".85" y1="0" x2=".1" y2="1"><stop stop-color="#ffe08a"/><stop offset=".5" stop-color="#e9a93a"/><stop offset="1" stop-color="#4c5a7a"/></linearGradient>
+      <clipPath id="open"><path d="M1086 392V236q0-26 25-32l86-22q27-6 27 22v214z"/></clipPath>
+      <g id="kid"><path d="M-13-22q-4-20 1-32 4-10 12-10t12 10q5 12 1 32l3 22h-10l-6-20-6 20h-10z"/><circle cy="-77" r="12.5"/></g>
+    </defs>
+    <rect width="1440" height="760" fill="url(#sky)"/>
+    <g fill="#dfe8ff"><circle cx="620" cy="70" r="2"/><circle cx="742" cy="150" r="1.6"/><circle cx="880" cy="58" r="2.4"/><circle cx="968" cy="196" r="1.6"/><circle cx="1290" cy="90" r="2"/><circle cx="1384" cy="210" r="1.8"/><circle cx="520" cy="240" r="1.6"/><circle cx="1040" cy="96" r="1.6"/><circle cx="180" cy="40" r="1.8"/><circle cx="330" cy="120" r="1.4"/></g>
+    <path d="M0 520q180-110 380-60t380-50 320 10 360-70v410H0z" fill="#223a74"/>
+    <circle class="lit" cx="1156" cy="318" r="330" fill="url(#halo)"/>
+    <path d="M0 600q240-90 520-40t460-110 460-20v330H0z" fill="#182b5c"/>
+    <path class="lit" d="M1092 396c-40 44-190 40-230 84-34 38 150 52 120 104-32 56-330 40-470 176h420c60-100 250-104 270-178 16-62-140-70-110-106 24-30 112-40 128-68z" fill="url(#road)"/>
+    <g clip-path="url(#open)"><rect x="1080" y="170" width="150" height="260" fill="#0a1230"/><g class="lit"><rect x="1080" y="170" width="150" height="260" fill="url(#dawn)"/><circle cx="1158" cy="392" r="46" fill="#fff8dc"/><g stroke="#fff8dc" stroke-width="7" stroke-linecap="round"><path d="M1158 326v-34M1116 340l-20-26M1200 340l18-28"/></g><path d="M1080 396q80-34 150-6v40h-150z" fill="#f2a43a"/></g></g>
+    <path d="M1086 392V236q0-26 25-32l86-22q27-6 27 22v214" fill="none" stroke="#6f8fdf" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0 690q170-56 360-30t330 100H0z" fill="#101d44"/><path d="M1440 560q-150 10-230 90t-250 110h480z" fill="#101d44"/>
+    <g fill="#0b1536">
+      <g transform="translate(1016 470) scale(.62)"><use href="#kid"/><path d="M12-40l26-26" stroke="#0b1536" stroke-width="9" stroke-linecap="round"/></g>
+      <g transform="translate(1052 466) scale(.56)"><use href="#kid"/></g>
+      <g transform="translate(876 612)"><use href="#kid"/><path d="M12-42l28-30" stroke="#0b1536" stroke-width="10" stroke-linecap="round"/></g>
+      <g transform="translate(612 742) scale(1.55)"><use href="#kid"/><path d="M12-42l30-34" stroke="#0b1536" stroke-width="10" stroke-linecap="round"/></g>
+    </g>
+    <path id="trail" d="M690 752c130-92 330-90 372-172 34-66-150-66-128-104 26-38 170-36 214-78" fill="none"/>
+    <g fill="none" stroke="#0a1230" stroke-width="7" stroke-linecap="round"><path d="M1290 760q-6-60-34-96M1306 760q4-74 34-112M1330 760q14-44 46-66M90 760q-4-50-26-78M108 760q6-58 30-84M1410 760q-4-50-24-70"/></g>
+  </svg>
+  <canvas class="fly" id="fly" aria-hidden="true"></canvas>
+  <div class="txt">
+    <p class="who">학교 밖 청소년들이 만들어가는 반디온</p>
+    <h1>작은 빛을 켜고<br>새로운 세상을<br>연결하다</h1>
+    <p class="d">13세부터 19세까지 학교 밖 청소년이 크루가 됩니다. 행사를 직접 기획하고 운영하며, 함께 일하는 경험을 쌓습니다.</p>
+    <div class="act"><a class="btn gold" href="#apply" data-type="crew">크루 지원하기</a><a class="btn ghost" href="#apply" data-type="org">기관 문의하기</a></div>
+  </div>
+</section>
+
+<style>
+.turns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#0b1434;color:#fff;overflow:hidden}
+.turn{position:relative;min-height:min(880px,calc(100svh - 68px));padding:clamp(44px,6vw,92px) clamp(20px,4.5vw,72px) 0;background:linear-gradient(#0b1434,#162a63 74%);overflow:hidden}
+.turn>.st{position:absolute;bottom:0;left:50%;height:100%;aspect-ratio:720/820;transform:translateX(-50%);overflow:visible;max-width:none}
+.aud{position:absolute;inset:auto 0 0;height:104px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='190' viewBox='0 0 220 190' fill='%23060b1f'%3E%3Ccircle cx='55' cy='38' r='32'/%3E%3Cpath d='M0 190v-50q4-68 55-68t55 68v50z'/%3E%3Ccircle cx='165' cy='46' r='32'/%3E%3Cpath d='M110 190v-42q4-68 55-68t55 68v42z'/%3E%3C/svg%3E") 0 0/220px auto round no-repeat}
+.turn:first-of-type .aud{left:calc(clamp(20px,4.5vw,72px) + 92px)}.seat{position:absolute;left:clamp(20px,4.5vw,72px);bottom:-6px;width:78px;height:84px}
+.turn h2,.turn .ds{position:relative;z-index:1}
+.turn h2 span{display:block}
+.turn .fr{font-size:clamp(26px,2.9vw,46px);font-weight:700;letter-spacing:-.03em}
+.turn .ln{height:4px;width:min(100%,430px);margin:14px 0 10px;border-radius:4px;background:linear-gradient(90deg,rgba(255,255,255,.25),#ffc52e);transform-origin:0 0;transition:transform .8s cubic-bezier(.3,.8,.3,1)}
+.turn .to{font-size:clamp(54px,7.1vw,124px);line-height:1.08;font-weight:800;letter-spacing:-.055em;padding-bottom:.08em;color:#ffd04a;background:linear-gradient(100deg,#fff 0,#ffe9a8 28%,#ffc52e 62%,#ffdf86);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;white-space:nowrap;clip-path:inset(-10% -5% -10% 0);transition:clip-path .9s cubic-bezier(.3,.8,.3,1)}
+.turn .ds{margin-top:16px;max-width:21em;font-size:clamp(18px,1.45vw,21px);font-weight:500;line-height:1.6;color:#fff}
+.idle,.idle *{animation-play-state:paused!important}
+.cone{transform:rotate(var(--r,0deg));transition:transform .35s ease-out,opacity .5s}.pool{transition:opacity .5s,transform .35s ease-out;opacity:.95}.fl{transform:translateX(var(--px,0px))}
+.kd{transition:transform .8s cubic-bezier(.2,1.5,.4,1) .75s,opacity .4s .75s}
+@keyframes wv{50%{transform:rotate(-13deg)}}@keyframes wv2{50%{transform:rotate(13deg)}}
+.wv{transform-origin:24px -124px;animation:wv 1.5s ease-in-out infinite}.wv2{transform-origin:-24px -124px;animation:wv2 1.5s ease-in-out infinite}
+@keyframes tw{50%{opacity:.12}}.tw{animation:tw 1.8s ease-in-out infinite}
+@keyframes dash{to{stroke-dashoffset:-60}}.link{animation:dash 1.6s linear infinite}@keyframes seat{50%{opacity:.4}}.seat{animation:seat 2.6s ease-in-out infinite}
+.turn.pre .cone,.turn.pre .pool{opacity:0}.turn.pre .kd{transform:translateY(130px);opacity:0}.turn.pre .to{clip-path:inset(-10% 100% -10% 0)}.turn.pre .ln{transform:scaleX(0)}
+@media(hover:hover) and (min-width:861px){.turns:hover .turn:not(:hover) .cone{opacity:.22}.turns:hover .turn:not(:hover) .pool{opacity:.2}.turn:hover .kd{transform:translateY(-10px) scale(1.05);transition-delay:0s}}
+@media(max-width:860px){.turns{grid-template-columns:minmax(0,1fr)}.turn{min-height:640px;padding-top:52px}.turn .to{font-size:clamp(50px,15vw,96px)}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="beam" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".5"/><stop offset=".35" stop-color="#9dc0ff" stop-opacity=".3"/><stop offset="1" stop-color="#6fa0ff" stop-opacity=".34"/></linearGradient></defs></svg>
+<section class="turns" id="slogan">
+  <article class="turn"><svg class="st" viewBox="0 0 720 820" aria-hidden="true"><path d="M-1500 640h3720v110H-1500z" fill="#22408f"/><path d="M-1500 640h3720v7H-1500z" fill="#4a6cc9"/><path d="M-1500 742h3720v90H-1500z" fill="#16296a"/>
+<g class="cone" style="transform-origin:440px -30px"><path d="M414-30h52L630 690H250z" fill="url(#beam)"/></g><ellipse class="pool fl" cx="440" cy="690" rx="190" ry="34" fill="#ffd04a"/><path d="M406-20h68l-10 40h-48z" fill="#0a1230"/><ellipse class="pool" cx="440" cy="21" rx="25" ry="7" fill="#fff6d2"/>
+<g transform="translate(440 692) scale(1.32)"><g class="kd r1"><ellipse cy="3" rx="44" ry="8" fill="#081030" opacity=".45"/><path d="M-13-62V-10M13-62V-10" stroke="#3a56ad" stroke-width="21" stroke-linecap="round"/><path d="M-24-3h17M7-3h17" stroke="#fff" stroke-width="13" stroke-linecap="round"/><path class="" d="M-24-124q-34 16-20 42" fill="none" stroke="#ffc52e" stroke-width="17" stroke-linecap="round"/><path class="wv" d="M24-124L62-172" fill="none" stroke="#ffc52e" stroke-width="17" stroke-linecap="round"/><path d="M-31-56v-60q0-25 25-25h12q25 0 25 25v60z" fill="#ffc52e"/><path d="M-9-141q9 13 18 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cy="-170" r="26" fill="#ffdcbc"/><path d="M-28-166q-4-37 28-37t28 37q-7-17-28-17t-28 17z" fill="#23262f"/><circle cx="-9" cy="-166" r="2.8" fill="#121318"/><circle cx="9" cy="-166" r="2.8" fill="#121318"/><path d="M-7-156q7 7 14 0" fill="none" stroke="#121318" stroke-width="2.6" stroke-linecap="round"/><rect x="-68" y="-112" width="42" height="54" rx="5" fill="#fff"/><path d="M-60-98h26M-60-87h26M-60-76h16" stroke="#2257e7" stroke-width="4" stroke-linecap="round"/><path d="M-28-170a28 28 0 0 1 56 0" fill="none" stroke="#2257e7" stroke-width="6"/><rect x="-34" y="-176" width="11" height="20" rx="5" fill="#2257e7"/><rect x="23" y="-176" width="11" height="20" rx="5" fill="#2257e7"/><path d="M28-158q-2 13-17 12" fill="none" stroke="#2257e7" stroke-width="4" stroke-linecap="round"/></g></g></svg><i class="aud"></i><svg class="seat" viewBox="0 0 78 84" aria-hidden="true"><rect x="4" y="4" width="70" height="90" rx="17" fill="none" stroke="#ffd768" stroke-width="4" stroke-dasharray="7 8"/></svg><h2><span class="fr">참가자에서</span><span class="ln"></span><span class="to">기획자로</span></h2><p class="ds">정해진 프로그램에 앉아 있던 청소년이 행사를 직접 기획하고 운영합니다.</p></article>
+  <article class="turn"><svg class="st" viewBox="0 0 720 820" aria-hidden="true"><path d="M-1500 640h3720v110H-1500z" fill="#22408f"/><path d="M-1500 640h3720v7H-1500z" fill="#4a6cc9"/><path d="M-1500 742h3720v90H-1500z" fill="#16296a"/>
+<g class="cone" style="transform-origin:360px -30px"><path d="M334-30h52L622 690H98z" fill="url(#beam)"/></g><ellipse class="pool fl" cx="360" cy="690" rx="262" ry="34" fill="#ffd04a"/><path d="M326-20h68l-10 40h-48z" fill="#0a1230"/><ellipse class="pool" cx="360" cy="21" rx="25" ry="7" fill="#fff6d2"/>
+<g transform="translate(196 690) scale(1.02)"><g class="kd r1"><ellipse cy="3" rx="44" ry="8" fill="#081030" opacity=".45"/><path d="M-13-62V-10M13-62V-10" stroke="#3a56ad" stroke-width="21" stroke-linecap="round"/><path d="M-24-3h17M7-3h17" stroke="#fff" stroke-width="13" stroke-linecap="round"/><path class="" d="M-24-124l-26 40" fill="none" stroke="#4fc3ff" stroke-width="17" stroke-linecap="round"/><path class="wv" d="M24-124L64-178" fill="none" stroke="#4fc3ff" stroke-width="17" stroke-linecap="round"/><path d="M-31-56v-60q0-25 25-25h12q25 0 25 25v60z" fill="#4fc3ff"/><path d="M-9-141q9 13 18 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cy="-170" r="26" fill="#ffdcbc"/><path d="M-28-166q-4-37 28-37t28 37q-7-17-28-17t-28 17z" fill="#5a3a24"/><circle cx="-9" cy="-166" r="2.8" fill="#121318"/><circle cx="9" cy="-166" r="2.8" fill="#121318"/><path d="M-7-156q7 7 14 0" fill="none" stroke="#121318" stroke-width="2.6" stroke-linecap="round"/><circle cx="66" cy="-184" r="20.8" fill="#fff" opacity=".28" class="tw"/><circle cx="66" cy="-184" r="8" fill="#fff6d2"/></g></g><g transform="translate(524 690) scale(1.02)"><g class="kd r3"><ellipse cy="3" rx="44" ry="8" fill="#081030" opacity=".45"/><path d="M-13-62V-10M13-62V-10" stroke="#3a56ad" stroke-width="21" stroke-linecap="round"/><path d="M-24-3h17M7-3h17" stroke="#fff" stroke-width="13" stroke-linecap="round"/><path class="" d="M24-124l26 40" fill="none" stroke="#ff7a59" stroke-width="17" stroke-linecap="round"/><path class="wv2" d="M-24-124L-64-178" fill="none" stroke="#ff7a59" stroke-width="17" stroke-linecap="round"/><path d="M-31-56v-60q0-25 25-25h12q25 0 25 25v60z" fill="#ff7a59"/><path d="M-9-141q9 13 18 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cy="-170" r="26" fill="#ffdcbc"/><path d="M-28-166q-4-37 28-37t28 37q-7-17-28-17t-28 17z" fill="#23262f"/><circle cx="-9" cy="-166" r="2.8" fill="#121318"/><circle cx="9" cy="-166" r="2.8" fill="#121318"/><path d="M-7-156q7 7 14 0" fill="none" stroke="#121318" stroke-width="2.6" stroke-linecap="round"/><circle cx="-66" cy="-184" r="20.8" fill="#fff" opacity=".28" class="tw"/><circle cx="-66" cy="-184" r="8" fill="#fff6d2"/></g></g><g transform="translate(360 696) scale(1.3)"><g class="kd r2"><ellipse cy="3" rx="44" ry="8" fill="#081030" opacity=".45"/><path d="M-13-62V-10M13-62V-10" stroke="#3a56ad" stroke-width="21" stroke-linecap="round"/><path d="M-24-3h17M7-3h17" stroke="#fff" stroke-width="13" stroke-linecap="round"/><path class="wv2" d="M-24-124L-50-190" fill="none" stroke="#ffc52e" stroke-width="17" stroke-linecap="round"/><path class="wv" d="M24-124L50-190" fill="none" stroke="#ffc52e" stroke-width="17" stroke-linecap="round"/><path d="M-31-56v-60q0-25 25-25h12q25 0 25 25v60z" fill="#ffc52e"/><path d="M-9-141q9 13 18 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cy="-170" r="26" fill="#ffdcbc"/><path d="M-28-166q-4-37 28-37t28 37q-7-17-28-17t-28 17z" fill="#2b2118"/><circle cx="-9" cy="-166" r="2.8" fill="#121318"/><circle cx="9" cy="-166" r="2.8" fill="#121318"/><path d="M-7-156q7 7 14 0" fill="none" stroke="#121318" stroke-width="2.6" stroke-linecap="round"/><circle cx="-52" cy="-198" r="26.0" fill="#fff" opacity=".28" class="tw"/><circle cx="-52" cy="-198" r="10" fill="#fff6d2"/><circle cx="52" cy="-198" r="26.0" fill="#fff" opacity=".28" class="tw"/><circle cx="52" cy="-198" r="10" fill="#fff6d2"/></g></g><path class="link" d="M264 492Q266 462 284 444M456 492Q454 462 436 444" fill="none" stroke="#ffd768" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13"/></svg><i class="aud"></i><h2><span class="fr">지원 대상에서</span><span class="ln"></span><span class="to">변화의 주체로</span></h2><p class="ds">도움을 받던 청소년이 또래를 먼저 만나 지원센터와 일자리로 이어줍니다.</p></article>
+</section>
+
+<style>
+.say{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px 72px;align-items:end}
+.say p{color:var(--pale);font-size:19px}.say p b{display:block;margin-top:14px;color:#fff}
+.book{display:flex;gap:10px;height:clamp(440px,44vw,620px);margin-top:clamp(44px,5vw,72px)}
+.pg{position:relative;flex:1;border-radius:24px;overflow:hidden;background:var(--night2);transition:flex .6s cubic-bezier(.2,.75,.2,1);cursor:default;outline-offset:4px}
+.pg.on{flex:6.2}
+.pg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s,filter .4s;filter:brightness(.62)}
+.pg.on img{filter:none}
+.pg div{position:absolute;inset:auto 0 0;padding:88px 30px 26px;background:linear-gradient(transparent,rgba(8,14,36,.9) 46%);opacity:0;transition:opacity .25s}
+.pg.on div{opacity:1;transition-delay:.25s}
+.pg h3{font-size:clamp(22px,2vw,30px)}.pg p{margin-top:4px;font-size:17px;line-height:1.55;color:#f4f4f6;max-width:34em}
+.dots{display:none;gap:8px;justify-content:center;margin-top:18px}.dots i{width:9px;height:9px;border-radius:9px;background:var(--line);transition:.3s}.dots i.on{width:28px;background:var(--gold)}
+@media(max-width:820px){.say{grid-template-columns:minmax(0,1fr)}.book{height:auto;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(4.5vw,20px));padding-inline:max(4.5vw,20px);scroll-padding-inline:max(4.5vw,20px);scrollbar-width:none}.book::-webkit-scrollbar{display:none}.pg,.pg.on{flex:0 0 min(82vw,420px);height:min(112vw,520px);scroll-snap-align:start}.pg img{filter:none}.pg div,.pg.on div{opacity:1;padding:80px 22px 22px}.dots{display:flex}}
+</style>
+<section class="band night" id="field"><div class="in">
+  <div class="say"><h2>“저는 2020년부터 학교&nbsp;밖 반딧불로 지내왔습니다.”</h2><p>어두운 길을 혼자 지나오며 깨달았습니다. 저와 같은 반딧불이 모이면 누군가에게는 길이 될 수 있겠구나.<b>반디온 대표 김한결</b></p></div>
+  <div class="book" id="book" tabindex="-1"></div><div class="dots" id="dots" aria-hidden="true"></div>
+</div></section>
+
+<style>
+.num{background:#fff}
+.bento{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(36px,4vw,60px)}
+.tile{border-radius:32px;padding:clamp(24px,3vw,44px);display:flex;flex-direction:column}
+.tile h3{font-size:clamp(21px,2vw,28px)}
+.tile .n{font-size:clamp(54px,7.4vw,112px);line-height:1;font-weight:800;letter-spacing:-.05em}
+.tile .src{font-size:15px;line-height:1.55;margin-top:auto;padding-top:20px}
+.t1{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:20px clamp(20px,3vw,48px);align-items:center;background:linear-gradient(160deg,#2d68ff,#1b49cf);color:#fff}.t1 .src{color:var(--pale)}
+.t2,.t3{background:var(--sky)}
+.t1 .n{margin-bottom:14px;font-variant-numeric:tabular-nums}
+#flow{display:block;width:100%;height:auto;touch-action:pan-y}
+#flow text{font-weight:800;fill:#fff}
+.p{color:#ffd23f;transition:color .35s}.p.dim{color:rgba(255,255,255,.34)}
+.p .q{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0);transition:transform .5s cubic-bezier(.2,1.8,.4,1)}.p.in .q{transform:none}
+@keyframes hopw{0%,24%,100%{transform:none}10%{transform:translateY(-7px)}}.p:not(.dim) .hp{animation:hopw 3.4s ease-in-out var(--d) infinite}
+@keyframes ring{from{transform:scale(.3);opacity:.9}to{transform:scale(1.5);opacity:0}}.wave{transform-box:fill-box;transform-origin:50% 50%;animation:ring 2.4s ease-out infinite}
+@keyframes go{to{stroke-dashoffset:-48}}.lane{animation:go 1.1s linear infinite;transition:opacity .4s}
+.tip1{margin-top:18px;font-weight:700;line-height:1.5;color:#ffe06b;min-height:3em}
+.grow{display:flex;flex-direction:column;justify-content:center;gap:20px;margin:22px 0 0;flex:1}
+.grow .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:700}.grow b{font-size:clamp(26px,2.7vw,40px);line-height:1.1;font-weight:800;letter-spacing:-.04em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ppl{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px 2px;margin-top:8px}
+.ppl i{position:relative;display:block;aspect-ratio:24/38}.ppl svg{position:absolute;inset:0;width:100%;height:100%}
+.ppl .g{color:#c4d5fb}.ppl .a{color:var(--vivid)}.ppl .m{color:var(--coral)}
+@keyframes pop{0%{transform:translateY(26px) scale(0)}60%{transform:translateY(-9px) scale(1.18)}100%{transform:none}}@keyframes hop{0%,55%,100%{transform:none}25%{transform:translateY(-9px)}}
+.ppl.go .a,.ppl.go .m{animation:pop .55s cubic-bezier(.3,.8,.4,1) var(--w) both}.ppl.go i.new{animation:hop 1.5s ease-in-out calc(1.4s + var(--w)) infinite}.ppl.no .a,.ppl.no .m{opacity:0}
+.plus{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;font-weight:700;font-size:17px}.plus span{display:inline-flex;align-items:center;gap:8px}.plus svg{width:18px;height:28px;flex:none}
+.rings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px;flex:1;align-items:center}
+.rings figure{text-align:center}.rings svg{display:block;width:100%;max-width:270px;margin:auto;overflow:visible}
+.rings figcaption{font-size:clamp(18px,1.6vw,22px);font-weight:800;margin-top:10px;line-height:1.35}
+.rings small{display:block;font-size:16px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}.rings em{display:inline-block;font-style:normal;font-size:16px;font-weight:800;border-radius:99px;padding:4px 14px;margin-top:8px;white-space:nowrap;color:#fff;background:var(--vivid);transition:transform .5s cubic-bezier(.2,2,.4,1),opacity .2s}.rings .up em{background:#ffb39c;color:var(--ink)}@keyframes fw{0%{transform:scale(.2);opacity:1}100%{transform:scale(1);opacity:0}}.fw{transform-box:fill-box;transform-origin:50% 50%;animation:fw .9s ease-out both}.fw.b{animation-delay:.18s}.rings em.no{transform:scale(0);opacity:0}
+.so{margin-top:16px;background:var(--navy);color:#fff;border-radius:32px;padding:clamp(28px,4vw,56px);font-size:clamp(21px,2.6vw,34px);line-height:1.5;font-weight:700;letter-spacing:-.025em}.so b{color:var(--gold)}
+@media(max-width:900px){.bento,.t1{grid-template-columns:minmax(0,1fr)}.tile,.so{border-radius:24px}}
+</style>
+<section class="band num" id="numbers"><div class="in">
+  <h2>학교를 떠날 때, 절반 가까이는 안내를 받지 못했습니다</h2>
+  <div class="bento">
+    <div class="tile t1">
+      <div class="tx"><p class="n" id="n45">45명</p><h3>100명 가운데 지원센터가 있다는 안내를 받지 못한 청소년</h3>
+      <p class="tip1" id="tip1">흐려진 사람을 마우스나 손가락으로 쓸어 보세요.</p>
+      <p class="src">2025 학교 밖 청소년 실태조사(성평등가족부, 2,811명 응답). 정보를 받은 적이 없다는 응답 45.3%를 100명으로 바꿔 그렸습니다.</p></div>
+      <svg id="flow" role="img" aria-label="학교를 떠난 100명 가운데 55명은 지원센터 안내를 받고, 45명은 안내를 받지 못했음을 사람 그림으로 나타낸 도표. 안내를 받지 못했다는 응답 45.3퍼센트를 뜻합니다."></svg>
+    </div>
+    <div class="tile t2"><h3>학교 밖 청소년은 4년 사이 약 3만 5천 명 늘었습니다</h3>
+      <div class="grow" id="grow"><div><div class="hd">2021년<b>14만 5,818명</b></div><div class="ppl" aria-hidden="true"></div></div><div><div class="hd">2025년<b>18만 694명</b></div><div class="ppl" aria-hidden="true"></div></div><p class="plus" id="plus"></p></div>
+      <p class="src">한국청소년정책연구원 추정, 6~17세</p></div>
+    <div class="tile t3"><h3>은둔 경험은 줄었지만 진로 찾기는 더 어려워졌습니다</h3>
+      <div class="rings" id="rings"></div>
+      <p class="src">굵은 고리는 2025년, 바깥 얇은 고리는 2023년입니다. 학교 밖 청소년 실태조사 2023년, 2025년(성평등가족부)</p></div>
+  </div>
+  <p class="so">은둔에서 벗어난 계기로 가장 많이 꼽힌 것은 지원센터 같은 서비스를 이용한 일이었습니다. <b>반디온은 또래가 먼저 다가가 그 연결을 만들려고 합니다.</b></p>
+</div></section>
+
+<style>
+.work{background:var(--mist)}
+.pages{display:grid;gap:24px;margin-top:clamp(36px,4vw,60px)}
+.page{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px clamp(32px,5vw,80px);align-items:center;border-radius:40px;padding:clamp(24px,4vw,60px)}
+.page{color:#fff}.page:nth-child(1){background:var(--night)}.page:nth-child(2){background:var(--navy)}.page:nth-child(3){background:var(--blue)}
+.page .lg{background:#fff;border-radius:28px;aspect-ratio:1;display:grid;place-items:center;padding:12%;max-height:460px;width:100%;overflow:hidden}
+.page .lg img{width:100%;height:auto;max-height:100%;object-fit:contain;transition:transform .6s cubic-bezier(.2,1.6,.4,1)}
+.page:hover .lg img,.page.on .lg img{transform:scale(1.07) rotate(-2deg)}
+.page h3{font-size:clamp(28px,3.5vw,48px);line-height:1.2;letter-spacing:-.04em}
+.page p{margin-top:16px;font-size:clamp(18px,1.5vw,20px);max-width:32em}
+.page dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px;margin-top:30px;padding-top:24px;border-top:2px solid rgba(255,255,255,.4)}
+.page dt{font-weight:800;font-size:17px;color:var(--gold)}.page dd{margin-top:4px;font-size:17px;line-height:1.55}
+@media(min-width:1000px) and (min-height:720px){.page{position:sticky;top:92px;min-height:min(600px,calc(100vh - 130px));box-shadow:0 -14px 44px rgba(8,14,36,.28)}.page:nth-child(2){top:108px}.page:nth-child(3){top:124px}}
+@media(max-width:820px){.page{grid-template-columns:minmax(0,1fr);border-radius:28px}.page .lg{aspect-ratio:auto;padding:24px;height:240px}.page .lg img{height:190px}.page dl{grid-template-columns:minmax(0,1fr);gap:14px}}
+</style>
+<section class="band work" id="work"><div class="in">
+  <h2>반디온이 하는 세 가지 일</h2>
+  <div class="pages">
+    <article class="page"><div class="lg"><img src="img/crew.webp" width="520" height="535" alt="반디온 크루 로고"></div><div>
+      <h3>한 명과의 작은 만남에서 시작합니다</h3><p>지역에서 혼자 지내는 학교 밖 청소년을 만나 함께 할 수 있는 역할을 찾습니다. 행사 기획, AI 콘텐츠, 홍보, 현장 운영을 배우고 직접 해봅니다.</p>
+      <dl><div><dt>누가</dt><dd>13~19세 학교 밖 청소년. 경험이 없어도 됩니다.</dd></div><div><dt>처음 하는 일</dt><dd>온라인 홍보 제작부터 시작할 수 있습니다.</dd></div><div><dt>해 온 일</dt><dd>학교와 유치원 DJ 행사, 진행, 영상·드론 촬영</dd></div></dl></div></article>
+    <article class="page"><div class="lg"><img src="img/festa.webp" width="520" height="393" alt="1319 희망 페스타 로고"></div><div>
+      <h3>학교 밖 청소년이 주인공인 축제를 엽니다</h3><p>크루가 기획부터 무대와 체험 부스 운영까지 맡는 직업 체험·진로 축제입니다. 1319는 13세부터 19세를 뜻합니다.</p>
+      <dl><div><dt>첫 페스타</dt><dd>2027년 5월, 경북 칠곡 왜관에서 준비하고 있습니다.</dd></div><div><dt>규모</dt><dd>50명 안팎의 작은 페스타로 시작합니다.</dd></div><div><dt>참가</dt><dd>재학생, 보호자, 지역 주민도 함께할 수 있습니다.</dd></div></dl></div></article>
+    <article class="page"><div class="lg"><img src="img/dream.webp" width="520" height="513" alt="꿈드림과 함께 로고"></div><div>
+      <h3>꿈드림센터에 함께할 일을 제안합니다</h3><p>검정고시 지원처럼 센터가 하던 일은 그대로 둡니다. 그 밖의 행사와 프로그램을 청소년이 직접 기획해서 제안합니다.</p>
+      <dl><div><dt>준비</dt><dd>2027년 한 해 동안 크루가 프로그램을 만듭니다.</dd></div><div><dt>제안</dt><dd>2028년부터 경북 지역 센터에 먼저 제안할 계획입니다.</dd></div><div><dt>전국</dt><dd>꿈드림센터는 전국에 222곳 있습니다.</dd></div></dl></div></article>
+  </div>
+</div></section>
+
+<style>
+.path{background:var(--night);color:#fff}
+.steps{display:flex;gap:10px;align-items:flex-end;margin-top:clamp(40px,5vw,72px)}
+.steps li{flex:1;display:flex;flex-direction:column;border-radius:24px;padding:24px 22px;background:var(--night2);transition:flex .5s cubic-bezier(.2,.75,.2,1),background .35s,color .35s;cursor:default}
+.steps{position:relative}.steps li:nth-child(2){background:#1d3a80}.steps li:nth-child(3){background:#2149a6}.steps li:nth-child(4){background:#2355c4}.steps li:nth-child(5){background:#2a63e2}.steps li.on{background:var(--gold)}
+
+.steps li:nth-child(1){min-height:290px}.steps li:nth-child(2){min-height:335px}.steps li:nth-child(3){min-height:380px}.steps li:nth-child(4){min-height:425px}.steps li:nth-child(5){min-height:470px}
+.steps time,.steps p{transition:color .35s}.steps time{font-size:16px;font-weight:700;color:var(--pale)}
+.steps h3{font-size:clamp(24px,2.2vw,32px);margin-top:4px}
+.steps p{margin-top:auto;padding-top:28px;font-size:18px;line-height:1.6;color:#f4f4f6}
+.steps .on{flex:1.55;background:var(--gold);color:var(--ink)}.steps .on time,.steps .on p{color:var(--ink)}
+.steps b.here{align-self:flex-start;background:var(--night);color:#fff;border-radius:99px;padding:3px 14px;font-size:15px;margin-bottom:12px}.steps li:not(.on) b.here{background:var(--gold);color:var(--ink)}
+@media(min-width:901px){.steps.pre li{transform:translateY(110px);opacity:0}.steps li{transition:flex .5s cubic-bezier(.2,.75,.2,1),background .35s,color .35s,transform .7s cubic-bezier(.2,1.3,.4,1) var(--w,0s),opacity .4s var(--w,0s)}}
+.path .note{margin-top:22px;font-size:16px;color:var(--pale)}
+@media(max-width:900px){.steps{flex-direction:column;align-items:stretch}.steps li,.steps li:nth-child(n){min-height:0;flex:none;padding:24px}.steps p{padding-top:8px}}
+</style>
+<section class="band path" id="path"><div class="in">
+  <h2>참여에서 경험으로,<br>경험에서 고용으로</h2>
+  <p class="lead">크루로 만난 청소년이 일자리를 얻는 데까지가 반디온이 그리는 길입니다.</p>
+  <ol class="steps" id="steps">
+    <li class="on"><b class="here">지금 여기</b><time>2026.11~2027.3</time><h3>만나기</h3><p>함께할 크루를 모읍니다. 목표는 7명, 지금은 3명입니다.</p></li>
+    <li><time>2027.3~6</time><h3>배우기</h3><p>AI 활용, 디자인, 행사 기획과 운영을 배웁니다.</p></li>
+    <li><time>2027.6~12</time><h3>해보기</h3><p>1319 희망 페스타와 꿈드림 연계 사업에서 실무를 맡습니다.</p></li>
+    <li><time>2028년</time><h3>일하기</h3><p>실력에 맞는 유급 일자리로 이어갑니다.</p></li>
+    <li><time>2029년</time><h3>함께 고용하기</h3><p>사회적기업 인증을 준비해 학교 밖 청소년을 직접 고용합니다.</p></li>
+  </ol>
+  <p class="note">앞으로의 계획이며, 진행 상황에 따라 시기가 바뀔 수 있습니다.</p>
+</div></section>
+
+<style>
+.partner{background:#fff}
+.tents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(36px,4vw,60px)}
+.tents li{position:relative;display:flex;flex-direction:column;border-radius:32px;padding:32px 30px;background:var(--mist);transition:background .35s,color .35s}
+.tents .pic{height:210px;display:flex;align-items:flex-end;margin-bottom:26px}
+.tents svg{display:block;height:auto;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.2,1.7,.4,1)}
+.tents .pre svg{transform:scale(.1)!important}@keyframes jump{0%,60%,100%{transform:none}30%{transform:translateY(-8px)}}.tents .pp{animation:jump 1.3s ease-in-out var(--d) infinite}.tents li:not(.on) .pp{animation-duration:2.6s}.tents strong{font-variant-numeric:tabular-nums;display:block;font-size:clamp(38px,4vw,58px);line-height:1.1;font-weight:800;letter-spacing:-.045em;margin-top:2px}
+.tents p{margin:12px 0 18px}
+.tents a{margin-top:auto;font-weight:700;padding:8px 0;align-self:flex-start}
+.tents .on{background:var(--night);color:#fff}.tents .on svg{transform:scale(1.07)}
+.all{margin-top:16px;border-radius:32px;background:var(--sky);padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:center}.all p{max-width:44em}
+.all .btn{background:var(--night);color:#fff}
+@media(max-width:860px){.tents{grid-template-columns:minmax(0,1fr)}.tents li{border-radius:24px}.tents .pic{height:auto}.all{grid-template-columns:minmax(0,1fr);border-radius:24px}}
+</style>
+<section class="band partner" id="partner"><div class="in">
+  <h2>기관의 규모와 예산에 맞춰 페스타를 준비합니다</h2>
+  <p class="lead">꿈드림센터, 청소년수련관, 문화의집, 지자체 행사를 크루가 함께 기획하고 운영합니다.</p>
+  <ol class="tents" id="tents"></ol>
+  <div class="all"><p>세 가지 모두 체험 부스 10동, 행사 보험, 활동 결과 리포트가 들어 있습니다. 문의하시면 영업일 2일 안에 연락드리고, 기관에 맞는 구성과 견적을 제안합니다.</p><a class="btn" href="#apply" data-type="org">기관 문의하기</a></div>
+</div></section>
+
+<style>
+.faq{background:var(--sky)}
+.qs{position:relative;margin-top:clamp(32px,4vw,56px)}
+.qs button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:2px solid rgba(16,27,64,.18);padding:20px 0;font-size:clamp(19px,1.7vw,24px);line-height:1.4;font-weight:700;letter-spacing:-.02em;cursor:pointer;transition:padding .3s}
+.qs .on button{border-color:var(--ink)}
+.qs .a{font-size:19px;line-height:1.75}
+@media(min-width:900px){.qs{padding-right:52%;min-height:480px}.qs::after{content:"";position:absolute;inset:0 0 0 auto;width:47%;background:#fff;border-radius:32px}.qs .a{z-index:1}.qs .on button{padding-left:18px}.qs button{opacity:.72}.qs .on button{opacity:1}
+.qs .a{position:absolute;right:0;top:0;bottom:0;width:47%;padding:clamp(28px,3.4vw,52px);font-size:clamp(20px,1.8vw,25px);line-height:1.65;font-weight:500;visibility:hidden;opacity:0;transition:opacity .25s}.qs .on .a{visibility:visible;opacity:1}}
+@media(max-width:899px){.qs .a{display:none;padding:16px 0 26px}.qs .on .a{display:block}}
+</style>
+<section class="band faq" id="faq"><div class="in"><h2>자주 묻는 질문</h2><div class="qs" id="qs"></div></div></section>
+
+<style>
+.apply{background:var(--navy)}.apply .l{color:#fff}
+.apply .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px 72px;align-items:start}
+.apply .l{position:sticky;top:110px}
+.apply img{width:min(100%,380px);height:auto;margin-top:36px;display:block;background:#fff;border-radius:28px;padding:26px}
+form{background:#fff;border-radius:24px;padding:clamp(22px,3.5vw,40px);display:grid;gap:22px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tabs label,.roles label{position:relative;display:flex;align-items:center;justify-content:center;min-height:48px;padding:6px 14px;border:2px solid #cfd6ea;border-radius:12px;font-weight:700;font-size:16px;text-align:center;cursor:pointer}
+.tabs input,.roles input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.tabs label:has(:checked),.roles label:has(:checked){background:var(--night);border-color:var(--night);color:#fff}
+.tabs label:has(:focus-visible),.roles label:has(:focus-visible){outline:3px solid var(--blue);outline-offset:2px}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.roles label{min-height:44px;border-radius:999px;font-weight:600}
+fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}fieldset[hidden]{display:none}
+.f{display:block;font-weight:700;font-size:16px}.wide{grid-column:1/-1}
+.f input,.f select,.f textarea{display:block;width:100%;min-height:50px;margin-top:6px;padding:12px 14px;border:2px solid #cfd6ea;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-weight:500}
+.f textarea{min-height:120px;resize:vertical}.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--ink)}
+.f input.bad,.f select.bad{border-color:#c8322b}
+.tip{font-size:15px;color:var(--sub)}
+.guard{background:#e8eefc;border-radius:14px;padding:18px}
+.ok{display:flex;gap:12px;align-items:flex-start;font-size:16px;font-weight:600}.ok input{flex:none;width:24px;height:24px;margin:1px 0 0;accent-color:var(--ink)}
+form details{border:0!important;border-radius:12px;background:#f3f5fb;padding:0 16px}form summary{min-height:48px;font-size:15px;padding:8px 0}form details p{padding:0 0 14px;font-size:15px}
+#send{background:var(--night);color:#fff;width:100%}#send:hover{background:#23407f}#send:disabled{opacity:.6}
+#msg{border-radius:12px;padding:14px 16px;font-weight:600;background:#e8f6ee;color:#0f5132}#msg.err{background:#fdeceb;color:#9c221c}#msg:empty{display:none}
+.hp{position:absolute;left:-9999px}
+form summary{display:flex;align-items:center;gap:8px;font-weight:700;cursor:pointer;list-style:none}form summary::-webkit-details-marker{display:none}form summary::after{content:"";margin-left:auto;width:10px;height:10px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-3px,-3px)}
+@media(max-width:900px){.apply .in{grid-template-columns:minmax(0,1fr)}.apply .l{position:static}.apply img{max-width:280px;margin-top:24px}}
+@media(max-width:520px){fieldset{grid-template-columns:minmax(0,1fr)}.tabs label{padding:6px 4px;font-size:15px}}
+</style>
+<section class="band apply" id="apply"><div class="in">
+  <div class="l"><h2>당신의 빛을 켜 주세요</h2><p class="lead">크루 지원, 기관 문의, 후원 제안을 모두 여기서 받습니다. 영업일 2일 안에 연락드리겠습니다.</p><img src="img/bandion.webp" width="900" height="512" alt="반디온. 작은 빛을 켜고 새로운 세상을 연결하다"></div>
+  <form id="form" name="bandion" method="POST" data-netlify="true" netlify-honeypot="website" novalidate>
+    <input type="hidden" name="form-name" value="bandion"><label class="hp" aria-hidden="true">비워 두세요 <input name="website" id="website" tabindex="-1" autocomplete="off"></label>
+    <div class="tabs" role="radiogroup" aria-label="문의 종류">
+      <label><input type="radio" name="종류" id="t-crew" value="크루 지원" checked>크루 지원</label><label><input type="radio" name="종류" id="t-org" value="기관 문의">기관 문의</label><label><input type="radio" name="종류" id="t-fund" value="후원 제안">후원 제안</label>
+    </div>
+    <fieldset id="f-crew">
+      <label class="f">이름 또는 닉네임<input id="c-name" name="크루 이름" required autocomplete="nickname"></label>
+      <label class="f">만 나이<select id="c-age" name="나이" required><option value="">골라 주세요</option><option>13세</option><option>14세</option><option>15세</option><option>16세</option><option>17세</option><option>18세</option><option>19세</option></select></label>
+      <label class="f">연락처<input id="c-tel" name="크루 연락처" required type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></label>
+      <label class="f">사는 지역<input id="c-area" name="지역" placeholder="예: 경북 칠곡"></label>
+      <div class="wide guard" id="guard" hidden><p class="tip" style="margin-bottom:12px">만 14세 미만은 보호자의 동의가 필요합니다. 보호자와 함께 적어 주세요.</p><fieldset id="f-guard" disabled><label class="f">보호자 성함<input id="g-name" name="보호자 성함" required></label><label class="f">보호자 연락처<input id="g-tel" name="보호자 연락처" required type="tel" inputmode="tel"></label><label class="ok wide"><input type="checkbox" id="g-ok" name="보호자 동의" value="동의" required><span>보호자로서 지원과 개인정보 수집에 동의합니다.</span></label></fieldset></div>
+      <div class="wide"><span class="f" id="r-lab">해보고 싶은 역할</span><div class="roles" id="roles" role="group" aria-labelledby="r-lab"></div></div>
+    </fieldset>
+    <fieldset id="f-org" hidden disabled>
+      <label class="f">기관·단체명<input id="o-org" name="기관명" required autocomplete="organization"></label>
+      <label class="f">담당자 성함<input id="o-name" name="담당자" required autocomplete="name"></label>
+      <label class="f">연락처<input id="o-tel" name="담당자 연락처" required type="tel" inputmode="tel" autocomplete="tel"></label>
+      <label class="f">이메일<input id="o-mail" name="이메일" type="email" autocomplete="email"></label>
+      <label class="f" id="o-pk">관심 있는 구성<select id="o-pack" name="구성"><option value="">아직 정하지 않았어요</option><option>기본형</option><option>표준형</option><option>축제형</option></select></label>
+      <label class="f" id="o-wh">희망 시기<select id="o-when" name="시기"><option value="">아직 정하지 않았어요</option><option>2027년 상반기</option><option>2027년 하반기</option><option>2028년 이후</option></select></label>
+    </fieldset>
+    <label class="f">하고 싶은 말<textarea id="memo" name="내용" placeholder="편하게 적어 주세요. 비워 두어도 됩니다."></textarea></label>
+    <details><summary>개인정보를 이렇게 다룹니다</summary><p>연락과 상담을 위해 위에 적은 정보만 받습니다. 상담이 끝나면 6개월 뒤에 지웁니다. 동의하지 않을 수 있지만, 그러면 지원이나 문의를 받을 수 없습니다.</p></details>
+    <label class="ok"><input type="checkbox" id="agree" name="개인정보 동의" value="동의" required><span>개인정보 수집과 이용에 동의합니다. (필수)</span></label>
+    <button class="btn" id="send" type="submit">크루 지원 보내기</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<style>
+footer{padding:56px max(5vw,20px) 48px}
+.help{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.help p{color:var(--pale);margin-top:6px}.help .act{margin:0}
+.end{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between;padding-top:32px;color:var(--pale);font-size:15px}
+.end img{height:60px;width:auto;display:block}.end a{color:#fff;display:inline-block;padding:8px 0}
+@media(max-width:760px){.help{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="night"><div class="in">
+  <div class="help"><div><h3>지금 혼자 버티고 있다면</h3><p>청소년상담전화 1388은 24시간 전화를 받습니다. 가까운 꿈드림센터도 찾아볼 수 있습니다.</p></div><div class="act"><a class="btn gold" href="tel:1388">1388 전화하기</a><a class="btn ghost" href="https://www.kdream.or.kr" target="_blank" rel="noopener">꿈드림센터 찾기</a></div></div>
+  <div class="end"><img src="img/logo-w.webp" width="361" height="150" alt="반디온"><p>학교 밖 청소년들이 만들어가는 반디온<br>대표 김한결</p><p><a href="https://bucolic-puppy-38bf0d.netlify.app/" target="_blank" rel="noopener">1319 페스타 사이트 보기</a><br>© 2026 반디온 BandiON</p></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=(q,r=document)=>[...r.querySelectorAll(q)],still=matchMedia('(prefers-reduced-motion:reduce)').matches,mouse=matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+/* ---------- 클릭 없이 반응: 마우스는 올리면, 손가락은 화면 가운데로 오면 켜집니다 ---------- */
+const hot=(items,{back=-1,scroll=true,on}={})=>{
+  const set=i=>{items.forEach((x,k)=>x.classList.toggle('on',k===i));on&&on(i)};
+  items.forEach((x,i)=>{x.addEventListener('pointerenter',e=>e.pointerType==='mouse'&&set(i));x.addEventListener('focusin',()=>set(i))});
+  if(mouse){if(back>=0)items[0].parentNode.addEventListener('pointerleave',()=>set(back))}
+  else if(scroll){const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&set(items.indexOf(e.target))),{rootMargin:'-42% 0px -42% 0px'});items.forEach(x=>io.observe(x))}
+  return set;
+};
+
+/* ---------- 도표 움직임: 화면에 들어올 때마다 처음부터 그립니다. draw(0)이 시작, draw(1)이 끝 ---------- */
+const move=(el,draw,ms,again)=>{
+  if(still)return draw(1);
+  let raf=0,at=0,inside=false;
+  const play=()=>{cancelAnimationFrame(raf);const t0=performance.now();const f=t=>{const k=Math.min(1,Math.max(0,(t-t0)/ms));at=k;draw(k);if(k<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
+  const io=new IntersectionObserver(([e])=>{const need=Math.min(.25,innerHeight*.4/e.boundingClientRect.height);
+    if(e.intersectionRatio>=need&&!inside){inside=true;play()}else if(!e.isIntersecting){inside=false;cancelAnimationFrame(raf);at=0;draw(0)}},{threshold:[0,.05,.1,.15,.2,.25,.3,.35]});io.observe(el);
+  if(again&&mouse)again.addEventListener('pointerenter',()=>at===1&&play());
+  return play;
+};
+// 시작 전에는 0을 보여주지 않고 숨깁니다. 화면을 읽어 주는 기능에는 항상 원래 숫자가 전달됩니다.
+const num=(el,k,now)=>{el.dataset.v??=el.textContent;el.style.opacity=k?1:0;el.textContent=k&&k<1?now:el.dataset.v},
+ ease=k=>1-(1-k)**3,part=(k,a,b)=>ease(Math.min(1,Math.max(0,(k-a)/(b-a)))),
+ man=n=>{n=Math.round(n);const m=Math.floor(n/1e4),r=n%1e4;return (m?m+'만'+(r?' ':''):'')+(r||!m?r.toLocaleString('ko-KR'):'')+'명'};
+
+/* ---------- 현장 사진 ---------- */
+const PH=[
+ ['dj','학교 운동장에서 음악을 틀다','학교 운동장에서 열린 행사에서 DJ를 맡았습니다.','62% 20%','운동장에서 DJ 장비를 다루는 모습'],
+ ['gear','장비도 직접 챙깁니다','DJ 장비와 마이크를 직접 옮기고 설치해 행사를 준비합니다.','40% 60%','DJ 장비와 헤드폰, 마이크'],
+ ['report','2026 학교 밖 청소년 지원사업 보고대회','2026년 11월 26~27일 경주. 전국 센터의 사례를 보고 함께할 일을 찾았습니다.','45% 0%','보고대회 행사 안내 벽'],
+ ['dream','꿈드림을 만난 날','보고대회 현장에서 지역마다 어떤 프로그램을 제안할지 구상했습니다.','50% 50%','꿈드림 캐릭터 팻말을 손에 든 모습'],
+ ['share','수성구 학교밖 성장 공유회','또래가 올해 경험한 일과 앞으로 하고 싶은 일을 발표하는 자리에 함께했습니다.','50% 50%','2026 수성구 학교밖 성장 공유회 현수막'],
+ ['badge','모두의 창업 2기 출범식','경북테크노파크 진출자로 참여해 반디온을 준비하고 있습니다.','60% 60%','모두의 창업 2기 출범식 이름표']];
+$('book').innerHTML=PH.map((p,i)=>`<figure class="pg${i?'':' on'}" tabindex="0"><img src="img/p-${p[0]}.webp" alt="${p[4]}" style="object-position:${p[3]}" ${i?'loading="lazy"':''}><div><h3>${p[1]}</h3><p>${p[2]}</p></div></figure>`).join('');
+$('dots').innerHTML=PH.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+hot(all('.pg'),{scroll:false});
+$('book').addEventListener('scroll',()=>{const b=$('book'),i=Math.round(b.scrollLeft/(b.firstChild.offsetWidth+10)),n=b.scrollLeft+b.clientWidth>b.scrollWidth-6?PH.length-1:i;all('i',$('dots')).forEach((d,k)=>d.classList.toggle('on',k===n))},{passive:true});
+
+/* 화면 밖에 있는 그림은 멈춰 둡니다 */
+{const o=new IntersectionObserver(e=>e.forEach(x=>x.target.classList.toggle('idle',!x.isIntersecting)));all('.turn,.tile,#steps,#tents').forEach(e=>{e.classList.add('idle');o.observe(e)})}
+
+/* ---------- 슬로건: 조명이 켜지고 글자가 드러납니다. 조명은 마우스를 따라 움직입니다 ---------- */
+all('.turn').forEach((t,i)=>move(t,k=>t.classList.toggle('pre',k<=(innerWidth>860?i*.28:0)),1800));
+if(mouse)$('slogan').addEventListener('pointermove',e=>all('.turn').forEach(t=>{const b=t.getBoundingClientRect();const r=Math.max(-3.5,Math.min(3.5,(b.left+b.width*.55-e.clientX)/b.width*6));t.style.setProperty('--r',r+'deg');t.style.setProperty('--px',-Math.tan(r*Math.PI/180)*720+'px')}));
+
+/* ---------- 도식 1: 학교를 떠난 100명이 두 갈래 띠로 나뉘고 사람 그림이 차례로 섭니다 ---------- */
+const flow=$('flow'),tip=$('tip1'),tip0=tip.textContent;let ps=[],bands=[],busy=false,big=null;
+const per='<g class="q"><g class="hp"><circle cy="-7.6" r="4.7" fill="currentColor"/><path d="M-7.6 12V5.6a7.6 7.6 0 0 1 15.2 0V12z" fill="currentColor"/></g></g>';
+const school='<path d="M-52 40V-8h104v48z" fill="#fff"/><path d="M-60-8L0-46 60-8z" fill="#ff7a59"/><path d="M-11 40V14a11 11 0 0 1 22 0v26z" fill="#1b49cf"/><g fill="#9cc0ff"><path d="M-42 4h18v14h-18zM24 4h18v14H24z"/></g><circle cy="-22" r="8" fill="#fff"/><path d="M0-27v5h4" stroke="#1b49cf" stroke-width="2" fill="none"/>';
+const centre='<circle class="wave" r="44" fill="none" stroke="#ffd23f" stroke-width="4"/><circle class="wave" r="44" fill="none" stroke="#ffd23f" stroke-width="4" style="animation-delay:1.2s"/><path d="M-34 34V-12L0-38l34 26v46z" fill="#ffd23f"/><path d="M-9 34V14a9 9 0 0 1 18 0v20z" fill="#1b49cf"/><path d="M0 2c-10-7-13-10-13-15a7 7 0 0 1 13-4 7 7 0 0 1 13 4c0 5-3 8-13 15z" fill="#fff"/>';
+const build=()=>{
+  const w=flow.clientWidth>520;if(w===big)return;big=w;
+  const V=w?[760,470]:[360,560],S=w?[76,226]:[180,62],D=w?[126,235]:[180,101],F=w?[190,235]:[180,140],A=w?[334,120]:[86,248],B=w?[334,360]:[274,248],C=w?[352,116]:[86,262],Z=w?1.12:.92,T=w?60:44;
+  const at=(x,y,n,g,h)=>i=>[x+i%n*g,y+(i/n|0)*h],up=w?at(436,62,11,29,34):at(24,344,7,21.5,27),dn=w?at(436,304,11,29,34):at(207,344,7,21.5,27);
+  /* 띠의 굵기도 55 대 45 */
+  const road=(P,o)=>w?`M${D[0]} ${D[1]+o}H${F[0]}C${F[0]+74} ${F[1]+o} ${P[0]-84} ${P[1]} ${P}`:`M${D[0]+o} ${D[1]}V${F[1]}C${F[0]+o} ${F[1]+54} ${P[0]} ${P[1]-62} ${P}`;
+  const ra=road(A,-T*.225),rb=road(B,T*.275),g=(id,P,a)=>`<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${D[0]}" y1="${D[1]}" x2="${w?P[0]:D[0]}" y2="${w?D[1]:P[1]}">${a}</linearGradient>`,L=w?24:19,mid=w?'middle':'start',lx=S[0]+(w?0:70);
+  flow.setAttribute('viewBox','0 0 '+V.join(' '));
+  flow.innerHTML=`<defs>${g('ga',A,'<stop stop-color="#fff"/><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#ffd23f"/>')+g('gb',B,'<stop stop-color="#fff"/><stop offset=".3" stop-color="#b9ceff"/><stop offset="1" stop-color="#7ea2ff" stop-opacity="0"/>')}</defs><g fill="none"><path class="bd" pathLength="1" d="${rb}" stroke="url(#gb)" stroke-width="${T*.45+.6}"/><path class="bd" pathLength="1" d="${ra}" stroke="url(#ga)" stroke-width="${T*.55+.6}"/><path class="lane" d="${ra}" stroke="#ffb400" stroke-opacity=".3" stroke-width="${T*.55}" stroke-dasharray="12 36"/></g>
+   <g transform="translate(${S})">${school}</g><text x="${lx}" y="${S[1]+(w?68:2)}" font-size="${w?20:18}" text-anchor="${mid}">학교를 떠난</text><text x="${lx}" y="${S[1]+(w?93:26)}" font-size="${w?20:18}" text-anchor="${mid}">100명</text>
+   <g transform="translate(${C}) scale(${w?1.06:.86})">${centre}</g>
+   <g transform="translate(${w?'352 358':'274 262'}) scale(${w?1.2:1})" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M-13-10a13 13 0 1 1 19 11c-5 3-6 5-6 10"/><path d="M0 24v.1"/></g>
+   <text x="${w?424:14}" y="${w?28:320}" font-size="${L}">안내 받음 <tspan id="c55" fill="#ffd23f">55명</tspan></text><text x="${w?424:197}" y="${w?270:320}" font-size="${L}">${w?'안내 받지 못함':'받지 못함'} <tspan id="c45">45명</tspan></text>`+
+   Array.from({length:100},(_,i)=>{const lit=i<55,j=lit?i:i-55,t=(lit?up:dn)(j);return `<g class="p${lit?'':' dim'}" transform="translate(${t}) scale(${Z})" style="--d:${((j%(w?11:7))*.09+(j/(w?11:7)|0)*.06).toFixed(2)}s">${per}</g>`}).join('');
+  ps=all('.p',flow).map((e,i)=>({e,lit:i<55,j:i<55?i:i-55,t:(i<55?up:dn)(i<55?i:i-55)}));bands=all('.bd',flow);
+};
+const place=k=>{
+  busy=k<1;const f=part(k,0,.4),na=k===1?55:Math.round(55*Math.min(1,Math.max(0,(k-.28)/.5))),nb=k===1?45:Math.round(45*Math.min(1,Math.max(0,(k-.42)/.5)));
+  bands.forEach(b=>b.setAttribute('stroke-dasharray',f>=1?'none':f+' 2'));flow.querySelector('.lane').style.opacity=f>=1?1:0;
+  ps.forEach(p=>{p.e.classList.toggle('in',p.j<(p.lit?na:nb));if(busy)p.e.classList.toggle('dim',!p.lit)});
+  num($('c55'),na?k:0,na+'명');num($('c45'),nb?k:0,nb+'명');num($('n45'),nb?k:0,nb+'명');
+};
+build();place(1);move(flow,place,3200);
+const fr=new ResizeObserver(()=>{const was=big;build();if(was!==big)place(1)});fr.observe(flow);
+{let n=0,timer;const wake=(x,y)=>{if(busy)return;const m=flow.getScreenCTM(),X=(x-m.e)/m.a,Y=(y-m.f)/m.d;ps.forEach(p=>{if(p.e.classList.contains('dim')&&Math.hypot(p.t[0]-X,p.t[1]-Y)<30){p.e.classList.remove('dim');n++}});if(n)tip.textContent=n>=45?'45명 모두에게 안내가 닿았습니다.':`${n}명에게 안내가 닿았습니다.`;clearTimeout(timer);timer=setTimeout(()=>{n=0;tip.textContent=tip0;if(!busy)ps.forEach(p=>p.e.classList.toggle('dim',!p.lit))},5000)};
+ flow.addEventListener('pointermove',e=>wake(e.clientX,e.clientY));flow.addEventListener('touchmove',e=>wake(e.touches[0].clientX,e.touches[0].clientY),{passive:true})}
+
+/* ---------- 도식 2: 사람 한 명이 1만 명 ---------- */
+{const g=$('grow'),man1='<svg class="CLS" style="STY" viewBox="0 0 24 38"><circle cx="12" cy="7" r="6.4" fill="currentColor"/><path d="M1.5 37V25a10.5 10.5 0 0 1 21 0v12z" fill="currentColor"/></svg>',who=(c,st='')=>man1.replace('CLS',c).replace('STY',st),lim=v=>Math.min(1,Math.max(0,v));
+ const [r1,r2]=all('.ppl',g),[x,y]=all('b',g),clip=(a,b)=>`clip-path:inset(0 ${(100-b*100).toFixed(1)}% 0 ${(a*100).toFixed(1)}%)`;
+ const row=(base,total,off)=>Array.from({length:20},(_,i)=>{const a=lim(base-i),t0=lim(total-i),t=t0<.1?0:t0;return `<i style="--w:${(off+i*.055).toFixed(2)}s" ${t>a&&i>14&&t>.3?'class="new"':''}>${who('g')}${a?who('a',clip(0,a)):''}${t>a?who('m',clip(a,t)):''}</i>`}).join('');
+ r1.innerHTML=row(14.5818,14.5818,0);r2.innerHTML=row(14.5818,18.0694,.55);
+ $('plus').innerHTML=`<span>${who('m','color:var(--coral)')}4년 사이 늘어난 3만 4,876명</span><span>${who('a','color:var(--vivid)')}그림 하나가 1만 명</span>`;
+ move(g,k=>{const p=part(k,0,.45),q=part(k,.25,.95);[r1,r2].forEach(e=>{e.classList.toggle('no',k===0);e.classList.toggle('go',k>0)});num(x,p?k:0,man(145818*p));num(y,q?k:0,man(180694*q))},2300)}
+
+/* ---------- 도식 3: 2023년 값까지 갔다가 2025년 값으로 움직이는 고리 ---------- */
+{const box=$('rings'),R=[['은둔 경험',42.6,35.1,'#2257e7','','▼ 7.5%p 감소','<path d="M-15 2L0-11 15 2M-10 0v13h20V0" />'],['진로 찾기 어려움',23.2,24.6,'#ff7a59','up','▲ 1.4%p 증가','<path d="M0-13v28M0-10h14l5 5-5 5H0M0 2h-13l-5 5 5 5H0"/>']],arc=(r,v)=>`stroke-dasharray="${(2*Math.PI*r*v/100).toFixed(2)} 999"`;
+ box.innerHTML=R.map(q=>`<figure class="${q[4]}"><svg viewBox="-110 -110 220 220" role="img" aria-label="${q[0]} 2023년 ${q[1]}퍼센트, 2025년 ${q[2]}퍼센트"></svg><figcaption>${q[0]}<small>${q[1]}% → ${q[2]}%</small></figcaption><em>${q[5]}</em></figure>`).join('');
+ const sv=all('svg',box),em=all('em',box);
+ const spark=(x,y,c)=>`<g transform="translate(${x} ${y})">${['',' b'].map((d,n)=>`<g class="fw${d}">${Array.from({length:10},(_,j)=>{const g=(j+n/2)*Math.PI/5,l=n?46:34;return `<circle cx="${l*Math.cos(g)}" cy="${l*Math.sin(g)}" r="4.5" fill="${[c,'#ffc52e','#4fc3ff'][j%3]}"/>`}).join('')}</g>`).join('')}</g>`;
+ let done=[];const draw=k=>R.forEach((q,i)=>{const a=part(k,i*.1,.42+i*.1),b0=part(k,.55+i*.08,.85+i*.08),b=b0>.985?1:b0,v=q[1]*a+(q[2]-q[1])*b,t=(v/100*360-90)*Math.PI/180;if(b===1&&done[i])return;done[i]=b===1;
+  sv[i].innerHTML=`<circle r="78" fill="none" stroke="#fff" stroke-width="24"/><g transform="rotate(-90)" fill="none" stroke-linecap="round"><circle r="103" stroke="#121318" stroke-width="4" ${arc(103,q[1]*a)}/><circle r="78" stroke="${q[3]}" stroke-width="24" ${arc(78,v)}/></g><circle cx="${78*Math.cos(t)}" cy="${78*Math.sin(t)}" r="21" fill="${q[3]}" opacity=".35"/><circle cx="${78*Math.cos(t)}" cy="${78*Math.sin(t)}" r="7" fill="#fff"/><g transform="translate(0 -31)" fill="none" stroke="${q[3]}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${q[6]}</g><text y="17" text-anchor="middle" fill="#121318" font-size="34" font-weight="800" letter-spacing="-1" opacity="${k?1:0}">${v.toFixed(1)}%</text><text y="40" text-anchor="middle" fill="#121318" font-size="15" font-weight="600">${b>.02?'2025년':'2023년'}</text>${b===1?spark(78*Math.cos(t),78*Math.sin(t),q[3]):''}`;em[i].classList.toggle('no',b<.9)});
+ draw(1);move(box,draw,3000,box.closest('.tile'))}
+
+/* ---------- 천막 크기로 보는 세 가지 구성 ---------- */
+const tent=(w,n)=>{const c=['#fff','#4f86ff'],k=6;let p='';for(let i=0;i<k;i++){const a=20+i*160/k,b=20+(i+1)*160/k;p+=`<path d="M100 26L${a} 84H${b}z" fill="${c[i%2]}"/><path d="M${a} 84H${b}v6a${80/k} ${80/k} 0 0 1-${160/k} 0z" fill="${c[(i+1)%2]}"/>`}
+  return `<svg style="width:${w}%;overflow:hidden" viewBox="0 0 200 150" aria-hidden="true"><path d="M100 26V4" stroke="#8ea6e2" stroke-width="3"/><path d="M101 4l24 8-24 8z" fill="#ffc52e"/><path d="M30 90h140v60H30z" fill="#31509f"/><path d="M30 90h7v60h-7zM163 90h7v60h-7z" fill="#8ea6e2"/>${p}${Array.from({length:n},(_,i)=>{const x=100+(i-(n-1)/2)*24;return `<g class="pp" style="--d:${i*.16}s"><circle cx="${x}" cy="120" r="7" fill="#ffdcbc"/><path d="M${x-9} 160v-22a9 9 0 0 1 18 0v22z" fill="${['#ffc52e','#4fc3ff','#ff7a59'][i%3]}"/></g>`}).join('')}</svg>`};
+$('tents').innerHTML=[
+ ['기본형','300만 원','기관 강당과 장비를 활용하는 센터 행사입니다. 청소년 MC 진행과 텐트, 테이블이 들어갑니다.','basic',46,1],
+ ['표준형','500만 원','센터의 한 해 대표 행사에 맞습니다. 이동식 음향 장비, 크루 활동비, 1분 영상이 더해집니다.','standard',64,3],
+ ['축제형','800만 원','지자체 축제나 기업 행사 규모입니다. 메인 무대와 음향, 조명을 설치하고 사진과 영상으로 기록합니다.','festival',80,5]
+].map((t,i)=>`<li class="${i===1?'on':''}"><div class="pic">${tent(t[4],t[5])}</div><h3>${t[0]}</h3><strong>${t[1]}</strong><p>${t[2]}</p><a href="https://bucolic-puppy-38bf0d.netlify.app/#/package/${t[3]}" target="_blank" rel="noopener">${t[0]} 자세히 보기</a></li>`).join('');
+hot(all('#tents li'));hot(all('#steps li'),{back:0});hot(all('.page'));
+/* 천막은 솟아오르며 금액이 올라가고, 단계는 왼쪽부터 차례로 올라옵니다 */
+{const t=$('tents'),won=all('strong',t),st=$('steps');
+ const wait=(el,gap)=>all('li',el).forEach((l,i)=>l.style.setProperty('--w',i*gap+'s')),free=el=>all('li',el).forEach(l=>l.style.setProperty('--w','0s'));
+ all('li',t).forEach((l,i)=>move(l,k=>{const d=innerWidth>860?i*.14:0,on=k>d;l.classList.toggle('pre',!on);num(won[i],on&&part(k,d,d+.6)>.02?k:0,Math.round([300,500,800][i]*part(k,d,d+.6)/10)*10+'만 원')},1500));
+ move(st,k=>{if(k===0||k===1)k?free(st):wait(st,.13);st.classList.toggle('pre',k===0)},1500)}
+
+/* ---------- 질문: PC는 올리면 오른쪽에 답이 나오고, 휴대폰은 누르면 펼쳐집니다 ---------- */
+$('qs').innerHTML=[
+ ['경험이 없어도 크루가 될 수 있나요?','네. 경험은 보지 않습니다. 사람을 만나는 일이 아직 어렵다면 포스터나 짧은 영상을 만드는 온라인 역할부터 시작할 수 있습니다.'],
+ ['크루 활동을 하면 돈을 받나요?','처음부터 모든 활동이 유급은 아닙니다. 일로 맡기는 활동은 최저시급 이상을 지키고, 2027년에는 파트타임 2명을 고용하는 것이 목표입니다.'],
+ ['만 14세가 안 되면 어떻게 지원하나요?','보호자의 동의가 필요합니다. 지원서에서 만 13세를 고르면 보호자 성함과 연락처를 적는 칸이 나옵니다.'],
+ ['꿈드림센터와는 어떤 관계인가요?','반디온은 꿈드림센터가 운영하는 곳은 아닙니다. 센터에 프로그램을 제안하고 함께하려는 청소년 팀입니다. 검정고시나 상담이 필요하면 가까운 꿈드림센터에 먼저 연락해 보세요.'],
+ ['사회적기업인가요?','아직 인증받은 사회적기업은 아닙니다. 학교 밖 청소년을 직접 고용하는 사회적기업이 되는 것을 목표로 준비하고 있습니다.'],
+ ['경북이 아닌 지역에서도 행사를 열 수 있나요?','지금은 경북을 먼저 준비하고 있습니다. 다른 지역은 일정과 이동 비용을 함께 상의한 뒤 진행합니다.']
+].map((q,i)=>`<div class="${i?'':'on'}"><button type="button" aria-expanded="${!i}" aria-controls="a${i}">${q[0]}</button><p class="a" id="a${i}">${q[1]}</p></div>`).join('');
+{const rows=all('#qs>div'),mark=i=>rows.forEach((r,k)=>r.firstChild.setAttribute('aria-expanded',k===i));
+ if(mouse)hot(rows,{on:mark});rows.forEach((r,i)=>r.firstChild.onclick=()=>{const open=!mouse&&r.classList.contains('on');rows.forEach((x,k)=>x.classList.toggle('on',k===i&&!open));mark(open?-1:i)})}
+
+/* ---------- 첫 화면: 반딧불이 모여 길이 되고, 몇 마리는 마우스나 손가락을 따라옵니다 ---------- */
+const hero=$('hero'),cv=$('fly'),cx=cv.getContext('2d'),trail=$('trail'),L=trail.getTotalLength();
+const glow=document.createElement('canvas');glow.width=glow.height=64;{const g=glow.getContext('2d'),r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(255,252,225,1)');r.addColorStop(.16,'rgba(255,221,110,.95)');r.addColorStop(.4,'rgba(255,197,46,.2)');r.addColorStop(1,'rgba(255,197,46,0)');g.fillStyle=r;g.fillRect(0,0,64,64)}
+const N=58,flies=Array.from({length:N},(_,i)=>{const r=n=>{const v=Math.sin((i+1)*n)*43758.5453;return v-Math.floor(v)};return{on:i<46,u:(i+.5)/46,a:r(12.9)*6.28,x:.04+r(78.2)*.92,y:.12+r(37.7)*.74,s:.55+r(4.1)*.7,d:(r(9.3)-.5)*26,px:0,py:0}});
+let W=0,H=0,pts=[],mix=still?1:0,seen=true,run=0,ptr={x:0,y:0,to:0,a:0};
+const fit=()=>{const b=cv.getBoundingClientRect(),q=Math.min(devicePixelRatio||1,2),m=trail.getScreenCTM();W=b.width;H=b.height;cv.width=W*q;cv.height=H*q;cx.setTransform(q,0,0,q,0,0);
+  pts=flies.map(f=>{const p=trail.getPointAtLength(f.u%1*L);return[p.x*m.a+m.e-b.left,p.y*m.d+m.f-b.top,.45+1.05*(1-f.u%1)]});draw(performance.now())};
+const draw=t=>{cx.clearRect(0,0,W,H);const k=mix*mix*(3-2*mix),w=still?0:t/1000,wide=W>920;ptr.a+=(ptr.to-ptr.a)*.06;
+  flies.forEach((f,i)=>{const sx=(wide&&f.y<.72?.52+f.x*.48:f.x)*W+Math.sin(w*.5+f.a)*26,sy=(wide?f.y:.56+f.y*.44)*H+Math.cos(w*.4+f.a*2)*20,p=pts[i],c=f.on?k:0;
+    let x=sx+(p[0]+f.d*.35*p[2]+Math.sin(w+f.a)*5-sx)*c,y=sy+(p[1]-14*p[2]+Math.cos(w*1.2+f.a)*6-sy)*c;
+    if(!f.on&&ptr.a>.01){const R=34+f.s*62;x+=(ptr.x+Math.cos(w*(.7+f.s*.5)+f.a)*R-x)*ptr.a;y+=(ptr.y+Math.sin(w*(.8+f.s*.4)+f.a)*R-y)*ptr.a}
+    f.px=f.px?f.px+(x-f.px)*(f.on?1:.09):x;f.py=f.py?f.py+(y-f.py)*(f.on?1:.09):y;
+    const r=(f.on?14+13*p[2]*c:16)*f.s*(.62+.2*Math.sin(w*1.8+f.a*3))+4;cx.drawImage(glow,f.px-r,f.py-r,r*2,r*2)})};
+const loop=t=>{mix+=(1-mix)*.02;draw(t);run=seen&&!document.hidden?requestAnimationFrame(loop):0};
+const go=()=>{if(!still&&!run&&seen&&!document.hidden)run=requestAnimationFrame(loop)};
+const lure=(x,y)=>{const b=hero.getBoundingClientRect();ptr.x=x-b.left;ptr.y=y-b.top;ptr.to=1};
+hero.addEventListener('pointermove',e=>e.pointerType==='mouse'&&lure(e.clientX,e.clientY));hero.addEventListener('pointerleave',()=>ptr.to=0);
+hero.addEventListener('touchmove',e=>lure(e.touches[0].clientX,e.touches[0].clientY),{passive:true});hero.addEventListener('touchend',()=>ptr.to=0);
+const fo=new ResizeObserver(fit);fo.observe(hero);
+const vo=new IntersectionObserver(e=>{seen=e[0].isIntersecting;go()});vo.observe(hero);
+document.addEventListener('visibilitychange',go);
+setTimeout(()=>hero.classList.remove('off'),still?0:700);
+
+/* ---------- 읽은 만큼 채워지는 줄과 지금 보는 메뉴 ---------- */
+const links=all('nav a'),secs=links.map(a=>$(a.hash.slice(1)));
+const pos=()=>{const d=document.documentElement;$('bar').style.transform=`scaleX(${d.scrollTop/(d.scrollHeight-innerHeight)||0})`;const n=secs.findLastIndex(s=>s.getBoundingClientRect().top<innerHeight*.4),end=$('apply').getBoundingClientRect().top<innerHeight*.4;links.forEach((a,i)=>a.classList.toggle('on',i===n&&!end))};
+addEventListener('scroll',pos,{passive:true});pos();
+
+/* ---------- 지원과 문의 ---------- */
+$('roles').innerHTML=['행사 기획','AI 콘텐츠','영상·촬영','디자인','MC·DJ','현장 운영','아직 모르겠어요'].map((r,i)=>`<label><input type="checkbox" id="role${i}" name="역할" value="${r}">${r}</label>`).join('');
+const form=$('form'),msg=$('msg'),say=(t,e)=>{msg.textContent=t;msg.className=e?'err':''};
+const kind=()=>{const crew=$('t-crew').checked,fund=$('t-fund').checked;$('f-crew').hidden=$('f-crew').disabled=!crew;$('f-org').hidden=$('f-org').disabled=crew;$('o-pk').hidden=$('o-wh').hidden=fund;$('o-pack').disabled=$('o-when').disabled=fund;$('send').textContent=(crew?'크루 지원':fund?'후원 제안':'기관 문의')+' 보내기';say('')};
+const age=()=>{const y=$('c-age').value==='13세';$('guard').hidden=!y;$('f-guard').disabled=!y};
+form.querySelectorAll('[name="종류"]').forEach(r=>r.onchange=kind);$('c-age').onchange=age;
+document.querySelectorAll('[data-type]').forEach(a=>a.addEventListener('click',()=>{$('t-'+a.dataset.type).checked=true;kind()}));
+form.addEventListener('input',e=>e.target.classList.remove('bad'));
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const need=[...form.elements].filter(x=>x.required&&x.willValidate&&!x.matches(':disabled')),bad=need.filter(x=>x.type==='checkbox'?!x.checked:!x.value.trim()||(x.type==='tel'&&x.value.replace(/\D/g,'').length<9));
+  form.querySelectorAll('.bad').forEach(x=>x.classList.remove('bad'));
+  if(bad.length){bad.forEach(x=>x.classList.add('bad'));bad[0].focus();say(bad[0].id==='agree'?'개인정보 수집과 이용에 동의해 주세요.':bad[0].type==='tel'?'연락처를 확인해 주세요.':'비어 있는 칸을 채워 주세요.',1);return}
+  if(!/(\.netlify\.app|bandion1319\.co\.kr)$/.test(location.hostname)){say('지금은 미리보기라 전송되지 않습니다. 사이트를 공개한 뒤부터 실제로 접수됩니다.',1);return}
+  $('send').disabled=true;say('보내는 중입니다.');
+  try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});if(!r.ok)throw 0;form.reset();kind();age();say('잘 받았습니다. 영업일 2일 안에 연락드리겠습니다.')}
+  catch{say('전송하지 못했습니다. 적은 내용은 그대로 있으니 잠시 뒤 다시 눌러 주세요.',1)}
+  $('send').disabled=false;
+});
+kind();age();
+}
+</script>
+</body>
+</html>
